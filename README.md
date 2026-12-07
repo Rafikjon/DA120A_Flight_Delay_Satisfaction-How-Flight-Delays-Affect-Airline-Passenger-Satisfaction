@@ -11,7 +11,7 @@
 | Mallesh | Data Analyst – EDA & Visualizations | Exploratory analysis, charts, dashboard, planning documents |
 
 ## 3. Introduction
-Punctuality is one of the most visible parts of the air-travel experience. When a flight departs or arrives late, passengers lose time, miss connections and often lose trust in the airline. This project analyses an airline passenger satisfaction survey of almost 130,000 passengers to measure how departure and arrival delays relate to overall satisfaction, and how strong the effect of delays is compared with service-quality factors such as seat comfort, online boarding and in-flight Wi-Fi.
+Punctuality is one of the most visible parts of the air-travel experience. When a flight departs or arrives late, passengers lose time, miss connections and often lose trust in the airline. This project analyses an airline passenger satisfaction survey of almost 13,000 passengers to measure how departure and arrival delays relate to overall satisfaction, and how strong the effect of delays is compared with service-quality factors such as seat comfort, online boarding and in-flight Wi-Fi.
 
 ## 4. Problem Statement
 Airlines operate in a highly competitive market where dissatisfied passengers can easily switch to a competitor. Retaining an existing customer is significantly cheaper than acquiring a new one, so understanding what drives dissatisfaction has direct financial value. Delays are partly outside an airline's control (weather, air traffic), while service quality is fully controllable. Without evidence on **how much** delays reduce satisfaction, and **whether good service can compensate for a delay**, airlines cannot decide where to invest: in punctuality, or in the passenger experience.
@@ -47,8 +47,7 @@ Airlines operate in a highly competitive market where dissatisfied passengers ca
 
 ## 8. Dataset
 **Name:** Airline Passenger Satisfaction
-**Source:** Kaggle (TJ Klein) – https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction
-**Size:** 129,880 passengers (train.csv 103,904 + test.csv 25,976), 25 columns
+**Size:** 12988 passengers (train.csv + test.csv)
 **Format:** CSV, tabular
 
 **Key variables**
