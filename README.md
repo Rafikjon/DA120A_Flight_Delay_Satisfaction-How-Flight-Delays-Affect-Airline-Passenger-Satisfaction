@@ -47,8 +47,7 @@ Airlines operate in a highly competitive market where dissatisfied passengers ca
 
 ## 8. Dataset
 **Name:** Airline Passenger Satisfaction
-**Source:** Kaggle (TJ Klein) – https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction
-**Size:** 129,880 passengers (train.csv 103,904 + test.csv 25,976), 25 columns
+**Size:** 12988 passengers (train.csv + test.csv)
 **Format:** CSV, tabular
 
 **Key variables**
