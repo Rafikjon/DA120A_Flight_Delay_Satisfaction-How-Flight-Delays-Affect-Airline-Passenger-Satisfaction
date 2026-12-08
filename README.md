@@ -1,37 +1,27 @@
 # Project Proposal
 
-## 1. Project Title
+##  Project Title
 **DA120A_Flight_Delay_Satisfaction** – How Flight Delays Affect Airline Passenger Satisfaction
 
-## 2. Team and Roles
+##  Team and Roles
 | Member | Role | Main responsibilities |
 |---|---|---|
 | Rafikjon | Team Lead / Data Engineer | Coordination, repository management, data loading and merging |
 | Taner | Data Analyst – Data Cleaning & Feature Engineering | Missing values, outliers, delay categories, feature preparation for modelling |
 | Mallesh | Data Analyst – EDA & Visualizations | Exploratory analysis, charts, dashboard, planning documents |
 
-## 3. Introduction
+##  Introduction
 Punctuality is one of the most visible parts of the air-travel experience. When a flight departs or arrives late, passengers lose time, miss connections and often lose trust in the airline. This project analyses an airline passenger satisfaction survey of almost 13,000 passengers to measure how departure and arrival delays relate to overall satisfaction, and how strong the effect of delays is compared with service-quality factors such as seat comfort, online boarding and in-flight Wi-Fi.
 
-## 4. Problem Statement
+##  Problem Statement
 Airlines operate in a highly competitive market where dissatisfied passengers can easily switch to a competitor. Retaining an existing customer is significantly cheaper than acquiring a new one, so understanding what drives dissatisfaction has direct financial value. Delays are partly outside an airline's control (weather, air traffic), while service quality is fully controllable. Without evidence on **how much** delays reduce satisfaction, and **whether good service can compensate for a delay**, airlines cannot decide where to invest: in punctuality, or in the passenger experience.
 
-## 5. Research Questions
-1. Is there a significant difference in satisfaction between passengers on delayed and on-time flights?
-2. How does the satisfaction rate change as delay length increases (on time, 1–15, 16–60, 60+ minutes)?
-3. Is arrival delay or departure delay more strongly related to dissatisfaction?
-4. Does the effect of delays differ by travel class, type of travel (business vs. personal) and customer type (loyal vs. disloyal)?
-5. Compared with service-quality ratings, how important are delays for predicting satisfaction?
+##  Research Questions
+Q1: Comparison of Passenger Satisfaction Between Delayed and On-Time Flights
+Q2: Relationship Between Flight Delay Duration and Passenger Satisfaction
+Q3: Are flight delays more important than service-quality factors when predicting passenger satisfaction?
 
-## 6. Objectives
-- Clean and prepare the dataset for analysis (missing values, outliers, encoding).
-- Create delay-based features (delay categories, delayed flag, delay recovered in flight).
-- Quantify the relationship between delays and satisfaction using descriptive statistics and statistical tests (chi-square, t-test / Mann-Whitney).
-- Identify the passenger segments most sensitive to delays.
-- Build a simple classification model (e.g., logistic regression / random forest) to rank the importance of delays against service factors.
-- Present findings in clear visualisations and actionable recommendations for airlines.
-
-## 7. Tools and Technology Stack
+## Tools and Technology Stack
 | Category | Tool | Purpose |
 |---|---|---|
 | Programming | Python 3 | Main analysis language |
@@ -45,7 +35,7 @@ Airlines operate in a highly competitive market where dissatisfied passengers ca
 | Collaboration | MS Teams | Team communication and instructor contact |
 | Planning | draw.io, Excel / Google Sheets | Mindmap and Gantt chart |
 
-## 8. Dataset
+##  Dataset
 **Name:** Airline Passenger Satisfaction
 **Size:** 12988 passengers (train.csv + test.csv)
 **Format:** CSV, tabular
@@ -74,18 +64,18 @@ It is the only candidate that contains both a precise delay measure and a direct
 - Departure and arrival delay are strongly correlated (r ≈ 0.97) – multicollinearity must be handled in modelling.
 - Some service ratings contain 0 = "not applicable", which must be treated separately from low ratings.
 
-## 9. Scope
+##  Scope
 **In scope:** descriptive and statistical analysis of delays vs. satisfaction, segment analysis, a baseline classification model, visualisations and recommendations.
 **Out of scope:** real-time data, airline/route-level analysis (not in the dataset), causal inference, deployment of a production model.
 
-## 10. Expected Deliverables
+##  Expected Deliverables
 1. Cleaned, documented dataset
 2. Jupyter notebooks (cleaning, feature engineering, EDA, modelling)
 3. Visualisations / dashboard
 4. Final report with findings and recommendations
 5. Final presentation
 
-## 11. Risks and Mitigation
+##  Risks and Mitigation
 | Risk | Mitigation |
 |---|---|
 | Survey data, not operational data – satisfaction is self-reported | State as limitation; focus on associations, not causation |
@@ -93,12 +83,6 @@ It is the only candidate that contains both a precise delay measure and a direct
 | Team availability | Clear task owners in Gantt chart, weekly check-in on MS Teams |
 | No airline, date or route information | Limit conclusions to passenger-level patterns |
 
-## 12. Workspace Setup Status
+##  Workspace Setup Status
 - **MS Teams channel:** DA120A_Flight_Delay_Satisfaction, instructor added.
 - **GitHub repository:** private, structured into `data/`, `src/`, `documentation/`, `logs/`; all team members and the instructor added as collaborators. Progress log maintained on the README main page.
-
-## 13. Supporting Documents
-- [Data Dictionary](data_dictionary.md)
-- [Project Execution Plan & Gantt Chart](execution_plan.md)
-- [Mindmap](mindmap.png)
-- [Cost Management Plan](cost_management_plan.md)
